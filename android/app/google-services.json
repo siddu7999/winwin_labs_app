@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "685413557307",
+    "project_id": "sensorwatch-2e183",
+    "storage_bucket": "sensorwatch-2e183.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685413557307:android:798799b77bba5642ade81e",
+        "android_client_info": {
+          "package_name": "com.example.winwin_labs_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "685413557307-bme016rgro27hu85kqu1s7k4htp1lrvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6tP3rVG1VmJ5cLt7XZez2C6GTjsXf5Mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "685413557307-bme016rgro27hu85kqu1s7k4htp1lrvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
